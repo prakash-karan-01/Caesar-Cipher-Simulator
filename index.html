@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Caesar Cipher Simulator</title>
+
+    <link rel="stylesheet" href="Style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="background-shape shape-one"></div>
+    <div class="background-shape shape-two"></div>
+
+    <main class="container">
+
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">🔐</div>
+
+            <div>
+                <h1>Caesar Cipher</h1>
+                <p>Encryption & Decryption Simulator</p>
+            </div>
+        </header>
+
+
+        <!-- Main Card -->
+        <section class="cipher-card">
+
+            <div class="intro">
+                <span class="badge">CRYPTOGRAPHY</span>
+
+                <h2>Secure Your Message</h2>
+
+                <p>
+                    Enter your message and choose a shift value to
+                    encrypt or decrypt using the Caesar Cipher technique.
+                </p>
+            </div>
+
+
+            <!-- Message -->
+            <div class="input-group">
+
+                <label for="message">
+                    Enter Your Message
+                </label>
+
+                <textarea id="message" placeholder="Type your message here..."></textarea>
+
+            </div>
+
+
+            <!-- Shift -->
+            <div class="input-group">
+
+                <label for="shift">
+                    Shift Value
+                </label>
+
+                <input type="number" id="shift" value="" min="0" max="25">
+
+                <small>
+                    Choose a value between 0 and 25
+                </small>
+
+            </div>
+
+
+            <!-- Buttons -->
+            <div class="buttons">
+
+                <button class="encrypt-btn" onclick="encryptMessage()">
+                    🔒 Encrypt
+                </button>
+
+                <button class="decrypt-btn" onclick="decryptMessage()">
+                    🔓 Decrypt
+                </button>
+
+                <button class="reset-btn" onclick="resetCipher()">
+                    ↻ Reset
+                </button>
+
+            </div>
+
+
+            <!-- Result -->
+            <div class="result-section">
+
+                <div class="result-header">
+                    <span>Result</span>
+                    <span id="status">Ready</span>
+                </div>
+
+                <div id="result" class="result-box">
+                    Your encrypted or decrypted message will appear here.
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- How It Works -->
+        <section class="how-it-works">
+
+            <h2>How Caesar Cipher Works</h2>
+
+            <div class="steps">
+
+                <div class="step">
+                    <div class="step-number">01</div>
+                    <h3>Enter Message</h3>
+                    <p>
+                        Type the message you want to encrypt or decrypt.
+                    </p>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">02</div>
+                    <h3>Choose Shift</h3>
+                    <p>
+                        Select how many positions each letter should move.
+                    </p>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">03</div>
+                    <h3>Encrypt / Decrypt</h3>
+                    <p>
+                        The system shifts the letters and generates the result.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <footer>
+            Caesar Cipher Simulation
+        </footer>
+
+    </main>
+
+    <script src="Script.js"></script>
+
+</body>
+
+</html>
